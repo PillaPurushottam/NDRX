@@ -1,0 +1,1 @@
+export const VITE_API_BASE = "http://localhost:8000";
